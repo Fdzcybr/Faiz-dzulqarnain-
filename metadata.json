@@ -1,0 +1,6 @@
+{
+  "name": "SuaraPustaka",
+  "description": "Pembaca buku dan dokumen suara AI dengan intonasi natural untuk PDF, DOCX, EPUB, TXT, Markdown, HTML, dan RTF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
